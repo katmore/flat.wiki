@@ -1,4 +1,4 @@
-'app' is the namespace unit associated a flat application.
+'app' is the namespace unit associated with a flat application.
 A list of example implementations given the logical application name of "my_app"
 
 \flat\app\lib\my_app
