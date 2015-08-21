@@ -1,13 +1,22 @@
-'app' is the namespace unit associated with a flat application.
-A list of example implementations given the logical application name of "my_app"
+**app** is the namespace unit associated with a flat application.
 
-\flat\app\lib\my_app
-   Namespace for common functions, especially business logic for "my_app".
-\flat\app\api\my_app 
-   Namespace for RESTful api definitions for "my_app".
-\flat\app\db\my_app
-   Namespace for database configurations used by any "my_app" resource.
-\flat\app\meta\app\my_app
-   Class defining an application's meta-data.
-\flat\app\helper\cli\my_app
-   Namespace for "my_app" command line process definitions.
+Example implementations of an **app** given the logical application name of _my_app_:
+
+
+* \flat\app\lib\my_app
+ * Namespace for common functions, especially business logic for "my_app".
+
+* \flat\app\api\my_app
+ * Namespace for RESTful api definitions for _my_app_.
+
+* \flat\app\db\my_app
+ * Namespace for database configurations used by any _my_app_ resource.
+
+* \flat\app\meta\app\my_app
+ * Class defining _my_app_'s meta-data.
+
+* \flat\app\helper\cli\my_app
+ * Namespace for _my_app_ command line process route definitions.
+
+* \flat\app\data\my_app
+ * Namespace for any generic data object definitions used by _my_app_.
