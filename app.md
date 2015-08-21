@@ -1,6 +1,6 @@
 ## app: namespace unit associated with a flat application.
 A flat application is a logical separation of resource definitions within a flat deployment package.
-A flat deployment may have multiple applications within a single deployment package.
+Multiple applications may exist within a single flat deployment package.
 
 Example implementations of an **app** given the logical application name of _my_app_:
 
