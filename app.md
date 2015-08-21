@@ -14,7 +14,7 @@ Example implementations of the **app** namespace unit; given the logical applica
  * Namespace for database configurations used by any _my_app_ resource.
 
 * \flat\app\meta\app\my_app
- * Class defining _my_app_'s meta-data.
+ * Class defining _my_app_'s meta-data; such as copyright, description, name, version, and similar.
 
 * \flat\app\helper\cli\my_app
  * Namespace for _my_app_ command line process route definitions.
