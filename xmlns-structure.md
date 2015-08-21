@@ -60,8 +60,8 @@
    * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
 `
 <mything>
-   <part key="my_first_thing">Thing 1</item>
-   <part key="my_second_thing">Thing 2</item>
+   <part key="my_first_thing">Thing 1</part>
+   <part key="my_second_thing">Thing 2</part>
 </mything>
 `
 * example flat document
