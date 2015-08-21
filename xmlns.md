@@ -1,0 +1,1 @@
+Placeholder for xmlns used by flat's XML serializer routines.
