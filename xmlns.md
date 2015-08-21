@@ -5,7 +5,7 @@
 * character encoding must be UTF-8
 * Top level node: "flat"
  * attributes:
-   * flat-xml-version: specification version of flat-xmlns used in the document.
+   * flat-xml-version: specify version of flat-xmlns used in the document.
     * meta: indicate meta-data regarding document, such as an object type that was mapped.
     * created: ISO 8601 formatted time of document creation.
     * crc32: crc32 polynomial expressed as a base16 number of a hypothetical object represented by the document, similar in purpose to the ETAG HTTP header.
