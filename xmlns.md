@@ -48,7 +48,6 @@
    * `<data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
     `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
     `xsi:type="xs:string">My String</data>`
-
 * Reserved attribute names:
  * "index": numerical integer value indicating a node's relationship to its parent as a reference.
    * example usage, considering a parent node "mylist" with 2 subset members:
