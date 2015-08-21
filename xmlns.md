@@ -8,8 +8,8 @@
    * flat-xml-version: specify version of flat-xmlns used in the document.
     * meta: indicate meta-data regarding document, such as an object type that was mapped.
     * created: ISO 8601 formatted time of document creation.
-    * crc32: crc32 polynomial of a hypothetical object represented by the document expressed as a base16 number, similar in purpose to the ETAG HTTP header.
-    * md5: md5 hash of a hypothetical object represented by the document expressed as a base16 number, similar in purpose to the ETAG HTTP header.
+    * crc32: crc32 polynomial of a hypothetical object represented by the document expressed as a base16 number.
+    * md5: md5 hash of a hypothetical object represented by the document expressed as a base16 number.
 * Base64 Encoding may be described for an attribute value:
  * the encoded attribute value should be prefixed with "data:application/octet-stream;base64,".
  * example usage, considering the value "hello"
