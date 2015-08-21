@@ -1,7 +1,8 @@
-**app** is the namespace unit associated with a flat application.
+## **app** is the namespace unit associated with a flat application.
+A flat application is a logical separation of resource definitions within a flat deployment package.
+A flat deployment may have multiple applications within a single deployment package.
 
 Example implementations of an **app** given the logical application name of _my_app_:
-
 
 * \flat\app\lib\my_app
  * Namespace for common functions, especially business logic for "my_app".
@@ -19,4 +20,4 @@ Example implementations of an **app** given the logical application name of _my_
  * Namespace for _my_app_ command line process route definitions.
 
 * \flat\app\data\my_app
- * Namespace for any generic data object definitions used by _my_app_.
+ * Namespace for any generic data object definitions used by any _my_app_ resource.
