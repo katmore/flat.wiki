@@ -5,7 +5,7 @@ Multiple applications may exist within a single flat deployment package.
 Example implementations of the **app** namespace unit; given the logical application name of _my_app_:
 
 * \flat\app\lib\my_app
- * Namespace for common functions, especially business logic for "my_app".
+ * Namespace for common functions, especially business logic, for "my_app".
 
 * \flat\app\api\my_app
  * Namespace for RESTful api definitions for _my_app_.
