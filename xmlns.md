@@ -50,13 +50,13 @@
     `xsi:type="xs:string">My String</data>`
 
 * Reserved attribute names:
- * "index": numerical integer value indicating a node's subset member reference to it's parent node.
+ * "index": numerical integer value indicating a node's relationship to its parent as a reference.
    * example usage, considering a parent node "mylist" with 2 subset members:
 `<mylist>
    <item index="0">Item 1</item>
    <item index="1">Item 2</item>
 </mylist>`
- * "key": string value indicating a node's subset member reference.
+ * "key": string value indicating a node's relationship to its parent as a reference.
    * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
 `
 <mything>
