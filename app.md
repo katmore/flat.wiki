@@ -1,4 +1,4 @@
-## **app** is the namespace unit associated with a flat application.
+## app: namespace unit associated with a flat application.
 A flat application is a logical separation of resource definitions within a flat deployment package.
 A flat deployment may have multiple applications within a single deployment package.
 
