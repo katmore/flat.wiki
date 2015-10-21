@@ -25,7 +25,7 @@
 * The "xsi:type" attribute ([see xsi documentation](http://www.w3.org/TR/xmlschema-1/#xsi_type)) may optionally describe a node's data type:
  * The "xsi:type" attribute value may be one of the following [primitive datatypes](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes):
    * "xs:DateTime"
-    *"xs:hexBinary"
+    * "xs:hexBinary"
     * "xs:base64Binary"
     * "xs:anyURI"
     * "xs:string"
