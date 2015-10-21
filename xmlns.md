@@ -1,5 +1,5 @@
 ## flat-xmlns structure
-### flat-xml-version 0.1
+### flat-xml-version 0.2
 
 * xml version: 1.0
 * character encoding must be UTF-8
@@ -17,20 +17,29 @@
 * Base64 Encoding may be described for an node value:
  * example usage, considering the value "hello"
    * `<mynode encoding="base64">aGVsbG8=</mynode>`
-* A subset of xsi methodology may optionally describe a node's data:
- * required attributes for xsi data description:
+* The "xsi:type" attribute ([see xsi documentation](http://www.w3.org/TR/xmlschema-1/#xsi_type)) may optionally describe a node's data type:
+ * required namespace declarations for xsi type description:
    * xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     * xmlns:xs="http://www.w3.org/2001/XMLSchema"
- * A subset of xsi types may be described with the attribute "xsi:type"
-   * xsi:type="xs:DateTime"
-    * xsi:type="xs:hexBinary"
-    * xsi:type="xs:base64Binary"
-    * xsi:type="xs:anyURI"
-    * xsi:type="xs:string"
-    * xsi:type="xs:integer"
-    * xsi:type="xs:decimal"
-    * xsi:type="xs:boolean"
- * A 'nil' value may be described with the attribute "xsi:null"
+    * xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns/extxs"
+ * The "xsi:type" attribute value may be one of the following [primitive datatypes](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes):
+   * "xs:DateTime"
+    *"xs:hexBinary"
+    * "xs:base64Binary"
+    * "xs:anyURI"
+    * "xs:string"
+    * "xs:integer"
+    * "xs:decimal"
+    * "xs:boolean"
+ * Additionally, the "xsi:type" attribute value may be one of the following [special flat xs extension datatypes](extxs):
+    * "extxs:Array"
+    * "extxs:Object"
+    * "extxs:NumericStringInt"
+    * "extxs:NumericStringFloat"
+    * "extxs:NumericString"
+    * "extxs:Resource"
+    * "extxs:UnknownType"
+ * A 'nil' value may be described with the attribute "xsi:nil", without requiring a type description.
    * xsi:nil="true"
  * example xsi usage, considering a 'string' type with the value "My String": 
    * `<mynode xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
