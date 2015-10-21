@@ -4,6 +4,11 @@
 * xml version: 1.0
 * character encoding must be UTF-8
 * Top level node: "flat"
+ * suggested namespace declarations:
+   * xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    * xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    * xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns/extxs"
+    * xmlns="https://github.com/katmore/flat/wiki/xmlns"
  * attributes:
    * flat-xml-version: specify version of flat-xmlns used in the document.
     * meta: indicate meta-data regarding document, such as an object type that was mapped.
@@ -14,14 +19,10 @@
  * the encoded attribute value should be prefixed with "data:application/octet-stream;base64,".
  * example usage, considering the value "hello"
    * `<mynode myattr="data:application/octet-stream;base64,aGVsbG8=" />`
-* Base64 Encoding may be described for an node value:
+* Base64 Encoding may be described for an node value using the namespace https://github.com/katmore/flat/wiki/xmlns/extxs:
  * example usage, considering the value "hello"
-   * `<mynode encoding="base64">aGVsbG8=</mynode>`
+   * `<mynode extxs:encoding="base64">aGVsbG8=</mynode>`
 * The "xsi:type" attribute ([see xsi documentation](http://www.w3.org/TR/xmlschema-1/#xsi_type)) may optionally describe a node's data type:
- * required namespace declarations for xsi type description:
-   * xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    * xmlns:xs="http://www.w3.org/2001/XMLSchema"
-    * xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns/extxs"
  * The "xsi:type" attribute value may be one of the following [primitive datatypes](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes):
    * "xs:DateTime"
     *"xs:hexBinary"
@@ -49,10 +50,10 @@
    * `<mynode xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
     `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
     `xsi:nil="true" />`
-* Reserved node names:
+* Reserved node names for namespace https://github.com/katmore/flat/wiki/xmlns/extxs
  * dump: nodes with name "dump" must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
-   * `<dump encoding="base64">aGVsbG8=</dump>`
-    * `<dump encoding="none">hello</dump>`
+   * `<extxs:dump extxs:encoding="base64">aGVsbG8=</dump>`
+    * `<extxs:dump extxs:encoding="none">hello</dump>`
  * data: nodes with the name "data" must use flat's xsi methodology to describe values.
    * `<data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
     `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
@@ -61,15 +62,15 @@
  * "index": numerical integer value indicating a node's relationship to its parent as a reference.
    * example usage, considering a parent node "mylist" with 2 subset members:
 `<mylist>
-   <item index="0">Item 1</item>
-   <item index="1">Item 2</item>
+   <item extxs:index="0">Item 1</item>
+   <item extxs:index="1">Item 2</item>
 </mylist>`
  * "key": string value indicating a node's relationship to its parent as a reference.
    * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
 `
 <mything>
-   <part key="my_first_thing">Thing 1</part>
-   <part key="my_second_thing">Thing 2</part>
+   <part extns:key="my_first_thing">Thing 1</part>
+   <part extns:key="my_second_thing">Thing 2</part>
 </mything>
 `
 * example flat document
