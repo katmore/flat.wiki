@@ -19,7 +19,7 @@
  * the encoded attribute value should be prefixed with "data:application/octet-stream;base64,".
  * example usage, considering the value "hello"
    * `<mynode myattr="data:application/octet-stream;base64,aGVsbG8=" />`
-* Base64 Encoding may be described for an node value using the namespace https://github.com/katmore/flat/wiki/xmlns/extxs:
+* Base64 Encoding may be described for an node value using the namespace https://github.com/katmore/flat/wiki/xmlns-extxs:
  * example usage, considering the value "hello"
    * `<mynode extxs:encoding="base64">aGVsbG8=</mynode>`
 * The "xsi:type" attribute ([see xsi documentation](http://www.w3.org/TR/xmlschema-1/#xsi_type)) may optionally describe a node's data type:
@@ -50,7 +50,7 @@
    * `<mynode xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
     `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
     `xsi:nil="true" />`
-* Reserved node names for namespace https://github.com/katmore/flat/wiki/xmlns/extxs
+* Reserved node names for namespace https://github.com/katmore/flat/wiki/xmlns-extxs
  * dump: nodes with name "dump" must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
    * `<extxs:dump extxs:encoding="base64">aGVsbG8=</dump>`
     * `<extxs:dump extxs:encoding="none">hello</dump>`
