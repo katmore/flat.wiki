@@ -1,6 +1,5 @@
-## flat-xmlns structure
+#flat xml namespace
 ### flat-xml-version 0.2
-
 * xml version: 1.0
 * character encoding must be UTF-8
 * Top level node: "flat"
