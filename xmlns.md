@@ -6,7 +6,8 @@
  * suggested namespace declarations:
    * xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     * xmlns:xs="http://www.w3.org/2001/XMLSchema"
-    * xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns/extxs"
+    * xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs"
+    * xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-object"
     * xmlns="https://github.com/katmore/flat/wiki/xmlns"
  * attributes:
    * flat-xml-version: specify version of flat-xmlns used in the document.
