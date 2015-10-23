@@ -46,6 +46,6 @@ See https://github.com/katmore/flat/wiki/xmlns for more specification details.
 
 #### Dump Node
 dump node: must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
- * examples:
+examples:
    * `<extxs:dump extxs:encoding="base64">aGVsbG8=</dump>`
     * `<extxs:dump extxs:encoding="none">hello</dump>`
