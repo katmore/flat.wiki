@@ -62,6 +62,7 @@ All examples in this specification assume this namespace has been declared with 
    <part extns:key="my_second_thing">Thing 2</part>
 </mything>
 `
+
 #### Dump Node
 dump node: must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
 examples:
