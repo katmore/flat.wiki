@@ -7,6 +7,7 @@ See https://github.com/katmore/flat/wiki/xmlns for more specification details.
 
 ### version 0.2
 
+#### Describing Object Node Type
 * Base64 Encoding may be described for an attribute value:
  * the encoded attribute value should be prefixed with "data:application/octet-stream;base64,".
  * example usage, considering the value "hello"
@@ -42,7 +43,9 @@ See https://github.com/katmore/flat/wiki/xmlns for more specification details.
    * `<mynode xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
     `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
     `xsi:nil="true" />`
-* reserved node names:
- * dump: nodes with name "dump" must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
+
+#### Dump Node
+dump node: must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
+ * examples:
    * `<extxs:dump extxs:encoding="base64">aGVsbG8=</dump>`
     * `<extxs:dump extxs:encoding="none">hello</dump>`
