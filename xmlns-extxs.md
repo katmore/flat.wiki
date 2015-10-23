@@ -16,7 +16,10 @@ All examples in this specification assume this namespace has been declared with 
 * Node value:
  * example usage, considering the value "hello"
    * `<mynode extxs:encoding="base64">aGVsbG8=</mynode>`
-
+ * data: nodes with the name "data" must use flat's xsi methodology to describe values.
+   * `<data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+    `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
+    `xsi:type="xs:string">My String</data>`
 ##### Null Object Value
 * The "xsi:type" attribute ([see xsi documentation](http://www.w3.org/TR/xmlschema-1/#xsi_type)) may optionally describe a node's data type:
  * The "xsi:type" attribute value may be one of the following [primitive datatypes](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes):
