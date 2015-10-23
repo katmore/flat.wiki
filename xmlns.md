@@ -3,7 +3,7 @@
 ### version 0.2
 * xml version: 1.0
 * character encoding must be UTF-8
-* Top level node: "flat"
+* Top level node:
  * suggested namespace declarations:
    * xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     * xmlns:xs="http://www.w3.org/2001/XMLSchema"
