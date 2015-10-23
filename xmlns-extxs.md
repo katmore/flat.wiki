@@ -5,47 +5,46 @@ Namespace for describing object metadata. For the purposes of the specification,
 
 See https://github.com/katmore/flat/wiki/xmlns for flat xml specification details.
 
-All examples in this specification assume this namespace has been declared with the tag "extxs"; ie: xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs".
+All examples in this specification assume this namespace has been declared with the tag "extxs"; ie: xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs", that the http://www.w3.org/2001/XMLSchema-instance namespace has been tagged as "xsi", and that the http://www.w3.org/2001/XMLSchema namespace as been tagged as "xs".
 
 ### version 0.2
-##### Base64 Encoding
-* Attribute value:
- * the encoded attribute value should be prefixed with "data:application/octet-stream;base64,".
- * example usage, considering the value "hello"
-   * `<mynode myattr="data:application/octet-stream;base64,aGVsbG8=" />`
-* Node value:
+### Base64 Encoding
+use attribute "extxs:encoding" with value "base64"
  * example usage, considering the value "hello"
    * `<mynode extxs:encoding="base64">aGVsbG8=</mynode>`
 
-##### Null Object Value
-* The "xsi:type" attribute ([see xsi documentation](http://www.w3.org/TR/xmlschema-1/#xsi_type)) may optionally describe a node's data type:
- * The "xsi:type" attribute value may be one of the following [primitive datatypes](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes):
+### Null Object Value
+A 'nil' value may be described with the attribute "xsi:nil" (without requiring an xsi:type attribute).
+
+For example:
+   * `<mynode xsi:nil="true" />`
+
+### Describing Data Types
+The "xsi:type" attribute may  describe a node's data type.
+This specification uses a subset of "xsi:type" attribute values:
    * "xs:DateTime"
-    * "xs:hexBinary"
-    * "xs:base64Binary"
-    * "xs:anyURI"
-    * "xs:string"
-    * "xs:integer"
-    * "xs:decimal"
-    * "xs:boolean"
- * Additionally, the "xsi:type" attribute value may be one of the following [special flat xs extension datatypes](extxs):
-    * "extxs:Array"
-    * "extxs:Object"
-    * "extxs:NumericStringInt"
-    * "extxs:NumericStringFloat"
-    * "extxs:NumericString"
-    * "extxs:Resource"
-    * "extxs:UnknownType"
- * A 'nil' value may be described with the attribute "xsi:nil" (without requiring an xsi:type attribute).
-   * xsi:nil="true"
+   * "xs:hexBinary"
+   * "xs:base64Binary"
+   * "xs:anyURI"
+   * "xs:string"
+   * "xs:integer"
+   * "xs:decimal"
+   * "xs:boolean"
+
+[See the w3.org documentation](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes) for more information on the above data types.
+
+Additionally, the "xsi:type" attribute value may be one of the following:
+ * "extxs:Array"
+ * "extxs:Object"
+ * "extxs:NumericStringInt"
+ * "extxs:NumericStringFloat"
+ * "extxs:NumericString"
+ * "extxs:Resource"
+ * "extxs:UnknownType"
  * example xsi usage, considering a 'string' type with the value "My String": 
-   * `<mynode xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-    `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
+ * `<mynode`
     `xsi:type="xs:string">My String</mynode>`
- * example xsi usage, considering a 'nil' value:
-   * `<mynode xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-    `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
-    `xsi:nil="true" />`
+
 
 #### Array index, Hashmap key
  * "index": numerical integer value indicating a node's relationship to its parent as a reference.
@@ -58,8 +57,8 @@ All examples in this specification assume this namespace has been declared with 
    * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
 `
 <mything>
-   <part extns:key="my_first_thing">Thing 1</part>
-   <part extns:key="my_second_thing">Thing 2</part>
+   <part extxs:key="my_first_thing">Thing 1</part>
+   <part extxs:key="my_second_thing">Thing 2</part>
 </mything>
 `
 
