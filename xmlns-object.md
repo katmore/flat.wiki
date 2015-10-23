@@ -8,3 +8,9 @@ All nodes in this namespace specify actual object node names and values, rather 
 For describing object metadata, see https://github.com/katmore/flat/wiki/xmlns-extxs.
 
 See https://github.com/katmore/flat/wiki/xmlns for flat xmlns specification details.
+
+#### generic 'data' nodes
+nodes with the name "data" must use flat's xsi methodology to describe values.
+   * `<data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+    `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
+    `xsi:type="xs:string">My String</data>`
