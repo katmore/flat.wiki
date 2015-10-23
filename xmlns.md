@@ -28,7 +28,6 @@
 * example flat document
 `<?xml version="1.0" encoding="UTF-8"?>
 <flat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:fx="https://github.com/katmore/flat/wiki/xmlns" xmlns="https://github.com/katmore/flat/wiki/xmlns-object" xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs" fx:created="1970-01-01T00:00:00-00:00" fx:crc32="34D2" fx:md5="5d41402abc4b2a76b9719d911017c592" fx:meta="flat\data\hello" fx:flat-xml-ver="0.1">
-   <data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-    `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
+   <data `
     `xsi:type="xs:string">hello</data>
 </flat>`
