@@ -3,18 +3,21 @@
 
 Namespace for describing object metadata. For the purposes of the specification, object metadata is defined as such properties as: data types, array indexes, encoding type, etc.
 
-See https://github.com/katmore/flat/wiki/xmlns for more specification details.
+See https://github.com/katmore/flat/wiki/xmlns for flat xml specification details.
+
+All examples in this specification assume this namespace has been declared with the tag "extxs"; ie: xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs".
 
 ### version 0.2
-
-#### Describing Object Node Type
-* Base64 Encoding may be described for an attribute value:
+##### Base64 Encoding
+* Attribute value:
  * the encoded attribute value should be prefixed with "data:application/octet-stream;base64,".
  * example usage, considering the value "hello"
    * `<mynode myattr="data:application/octet-stream;base64,aGVsbG8=" />`
-* Base64 Encoding may be described for an node value using the namespace https://github.com/katmore/flat/wiki/xmlns-extxs:
+* Node value:
  * example usage, considering the value "hello"
    * `<mynode extxs:encoding="base64">aGVsbG8=</mynode>`
+
+##### Null Object Value
 * The "xsi:type" attribute ([see xsi documentation](http://www.w3.org/TR/xmlschema-1/#xsi_type)) may optionally describe a node's data type:
  * The "xsi:type" attribute value may be one of the following [primitive datatypes](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes):
    * "xs:DateTime"
