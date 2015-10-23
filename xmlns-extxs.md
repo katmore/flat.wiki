@@ -47,6 +47,21 @@ All examples in this specification assume this namespace has been declared with 
     `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
     `xsi:nil="true" />`
 
+#### Array index, Hashmap key
+ * "index": numerical integer value indicating a node's relationship to its parent as a reference.
+   * example usage, considering a parent node "mylist" with 2 subset members:
+`<mylist>
+   <item extxs:index="0">Item 1</item>
+   <item extxs:index="1">Item 2</item>
+</mylist>`
+ * "key": string value indicating a node's relationship to its parent as a reference.
+   * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
+`
+<mything>
+   <part extns:key="my_first_thing">Thing 1</part>
+   <part extns:key="my_second_thing">Thing 2</part>
+</mything>
+`
 #### Dump Node
 dump node: must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
 examples:
