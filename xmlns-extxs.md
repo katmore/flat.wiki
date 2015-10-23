@@ -64,7 +64,7 @@ All examples in this specification assume this namespace has been declared with 
 `
 
 #### Dump Node
-dump node: must include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
+Include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
 examples:
    * `<extxs:dump extxs:encoding="base64">aGVsbG8=</dump>`
    * `<extxs:dump extxs:encoding="none">hello</dump>`
