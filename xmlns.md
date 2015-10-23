@@ -1,10 +1,15 @@
 #Flat XML Schema
 **An XML Namespace**
+
+Namespace for flat XML documents.
+
+All examples in this specification assume this namespace has been declared with the tag "fx"; ie: xmlns:fx="https://github.com/katmore/flat/wiki/xmlns".
+
 ### version 0.2
 * xml version: 1.0
 * character encoding must be UTF-8
 * Top level node:
- * suggested namespace declarations:
+ * Other suggested namespace declarations:
    * xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     * xmlns:xs="http://www.w3.org/2001/XMLSchema"
     * xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs"
@@ -16,10 +21,6 @@
     * fx:created: ISO 8601 formatted time of document creation.
     * fx:crc32: crc32 polynomial of a hypothetical object represented by the document; expressed as a base16 number.
     * fx:md5: md5 hash of a hypothetical object represented by the document; expressed as a base16 number.
- * data: nodes with the name "data" must use flat's xsi methodology to describe values.
-   * `<data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-    `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
-    `xsi:type="xs:string">My String</data>`
  * Attribute value:
    * the encoded attribute value should be prefixed with "data:application/octet-stream;base64,".
    * example usage, considering the value "hello"
