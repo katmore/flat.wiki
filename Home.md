@@ -1,8 +1,8 @@
 Flat is an experimental routable framework for php.
 
 * Read about:
- * [routing your application](https://github.com/katmore/flat/wiki/app)
- * [the **flat-xml** specification](https://github.com/katmore/flat/wiki/xmlns)
+ * [**flat routing** application](https://github.com/katmore/flat/wiki/app)
+ * [**flat-xml** specification](https://github.com/katmore/flat/wiki/xmlns)
 
 The flat framework. https://github.com/katmore/flat
 
