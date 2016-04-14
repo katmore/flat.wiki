@@ -1,7 +1,7 @@
 Flat is an experimental routable framework for php.
 
 * Read about:
- * [ideal namespace convention for routing your application with app](https://github.com/katmore/flat/wiki/app)
+ * [routing your application](https://github.com/katmore/flat/wiki/app)
  * [the **flat-xml** specification](https://github.com/katmore/flat/wiki/xmlns)
 
 The flat framework. https://github.com/katmore/flat
