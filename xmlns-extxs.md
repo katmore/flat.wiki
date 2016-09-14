@@ -41,6 +41,7 @@ Additionally, the "xsi:type" attribute value may be one of the following:
  * "extxs:NumericString"
  * "extxs:Resource"
  * "extxs:UnknownType"
+ * "extxs:EmptyString"
  * example xsi usage, considering a 'string' type with the value "My String": 
  * `<mynode`
     `xsi:type="xs:string">My String</mynode>`
