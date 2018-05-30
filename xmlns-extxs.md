@@ -29,7 +29,7 @@ This specification includes a subset of [xsi:type](http://www.w3.org/TR/xmlschem
 
 #### extxs:index attribute
 The `extxs:index` attribute describes a numerical integer value indicating a node's relationship to its parent; useful for when a node represents an array element.
-   * example usage, considering a parent node "mylist" with 2 subset members:
+   * example usage, considering a parent node `mylist` with two children:
       ```xml
       <mylist>
          <item extxs:index="0">Item 1</item>
@@ -38,7 +38,7 @@ The `extxs:index` attribute describes a numerical integer value indicating a nod
       ```
 #### extxs:key attribute
 The `extxs:key` attribute describes a node's relationship to its parent; useful for when a node represents a hashmap key/value association.
-   * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
+   * example usage, considering a parent node `mything` with a child having key `my_first_thing` and another having key `my_second_thing` with corresponding values of `Thing 1` and `Thing 2`:
       ```xml
       <mything>
          <part extxs:key="my_first_thing">Thing 1</part>
