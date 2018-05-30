@@ -46,7 +46,7 @@ The `extxs:key` attribute describes a node's relationship to its parent; useful 
       </mything>
       ```
 #### xsi:nil attribute
-A `null` node data value can be indicated with the `xsi:nil` attribute having the value `true`.
+The `xsi:nil` attribute having the value `true` describes that a node has no corresponding data value.
  * example of node with a `null` value:
       ```xml
       <mynode xsi:nil="true" />
