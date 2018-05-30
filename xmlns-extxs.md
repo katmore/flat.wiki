@@ -26,28 +26,28 @@ For Example:
 ### Describing Data Types
 The "xsi:type" attribute may  describe a node's data type.
 This specification uses a subset of "xsi:type" attribute values:
-   * "xs:DateTime"
-   * "xs:hexBinary"
-   * "xs:base64Binary"
-   * "xs:anyURI"
-   * "xs:string"
-   * "xs:integer"
-   * "xs:decimal"
-   * "xs:boolean"
+   * xs:DateTime
+   * xs:hexBinary
+   * xs:base64Binary
+   * xs:anyURI
+   * xs:string
+   * xs:integer
+   * xs:decimal
+   * xs:boolean
 
 [See the w3.org documentation](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes) for more information on the above data types.
 
 Additionally, the "xsi:type" attribute value may be one of the following:
- * "extxs:Array"
- * "extxs:Object"
- * "extxs:NumericStringInt"
- * "extxs:NumericStringFloat"
- * "extxs:NumericString"
- * "extxs:Resource"
- * "extxs:UnknownType"
- * "extxs:EmptyString"
+ * extxs:Array
+ * extxs:Object
+ * extxs:NumericStringInt
+ * extxs:NumericStringFloat
+ * extxs:NumericString
+ * extxs:Resource
+ * extxs:UnknownType
+ * extxs:EmptyString
  * example xsi usage, considering a 'string' type with the value "My String": 
- 
+
     ```xml
     <mynode xsi:type="xs:string">My String</mynode>
     ```
