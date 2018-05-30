@@ -9,23 +9,22 @@ All examples in this specification assume this namespace has been declared with 
 
 ### version 0.2
 ### Base64 Encoding
-use attribute "extxs:encoding" with value "base64"
- * example usage, considering the value "hello"
+Base64 encoding can be indicated for a node with the `extxs:encoding` attribute having the value `base64`.
+ * example of node with base64 encoding, (the node data has the value `hello`):
       ```xml
       <mynode extxs:encoding="base64">aGVsbG8=</mynode>`
       ```
 
-### Null Object Value
-A 'nil' value may be described with the attribute "xsi:nil" (without requiring an xsi:type attribute).
 
-For Example:
-```xml
-<mynode xsi:nil="true" />
-```
+      ```
 
-### Describing Data Types
-The "xsi:type" attribute may  describe a node's data type.
-This specification uses a subset of "xsi:type" attribute values:
+### Describing Data Types.
+This specification 
+
+
+
+#### xsi:type attribute values
+This specification includes a subset of [xsi:type](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes) attribute values (those with the `xs` prefix) and an extended set of type description values (those with the `extxs` prefix).
    * xs:DateTime
    * xs:hexBinary
    * xs:base64Binary
@@ -34,27 +33,17 @@ This specification uses a subset of "xsi:type" attribute values:
    * xs:integer
    * xs:decimal
    * xs:boolean
+   * extxs:Array
+   * extxs:Object
+   * extxs:NumericStringInt
+   * extxs:NumericStringFloat
+   * extxs:NumericString
+   * extxs:Resource
+   * extxs:UnknownType
+   * extxs:EmptyString
 
-[See the w3.org documentation](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes) for more information on the above data types.
-
-Additionally, the "xsi:type" attribute value may be one of the following:
- * extxs:Array
- * extxs:Object
- * extxs:NumericStringInt
- * extxs:NumericStringFloat
- * extxs:NumericString
- * extxs:Resource
- * extxs:UnknownType
- * extxs:EmptyString
- * example xsi usage, considering a 'string' type with the value "My String": 
-
-    ```xml
-    <mynode xsi:type="xs:string">My String</mynode>
-    ```
-
-
-#### Array index, Hashmap key
- * "index": numerical integer value indicating a node's relationship to its parent as a reference.
+#### extxs:index attribute
+The `extxs:index` attribute describes a numerical integer value indicating a node's relationship to its parent; useful for when a node represents an array element.
    * example usage, considering a parent node "mylist" with 2 subset members:
       ```xml
       <mylist>
@@ -62,7 +51,8 @@ Additionally, the "xsi:type" attribute value may be one of the following:
          <item extxs:index="1">Item 2</item>
       </mylist>
       ```
- * "key": string value indicating a node's relationship to its parent as a reference.
+#### extxs:key attribute
+The `extxs:key` attribute describes a node's relationship to its parent; useful for when a node represents a hashmap key/value association.
    * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
       ```xml
       <mything>
@@ -70,9 +60,14 @@ Additionally, the "xsi:type" attribute value may be one of the following:
          <part extxs:key="my_second_thing">Thing 2</part>
       </mything>
       ```
+#### xsi:nil attribute
+A `null` node data value can be indicated with the `xsi:nil` attribute having the value `true`.
+ * example of node with a `null` value:
+      ```xml
+      <mynode xsi:nil="true" />
 
-#### Dump Node
-Include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
+### extxs:dump node
+A `extxs:dump` node describes a parent node's data value and indicates that it cannot be reliably unserialized. A dump value's encoding can be described with the `extxs:encoding` attribute.
    * example dump using "base64" encoding:
       ```xml
       <extxs:dump extxs:encoding="base64">aGVsbG8=</dump>
