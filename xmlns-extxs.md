@@ -73,7 +73,6 @@ Additionally, the "xsi:type" attribute value may be one of the following:
 
 #### Dump Node
 Include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
-examples:
    * example dump using "base64" encoding:
       ```xml
       <extxs:dump extxs:encoding="base64">aGVsbG8=</dump>
