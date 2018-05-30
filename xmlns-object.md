@@ -1,4 +1,4 @@
-#Flat XML Object
+# Flat XML Object
 **An XML Namespace**
 
 Namespace for nodes and attributes related to an object represented by a flat xml document.
@@ -11,6 +11,8 @@ See https://github.com/katmore/flat/wiki/xmlns for flat xmlns specification deta
 
 #### generic 'data' nodes
 nodes with the name "data" must use flat's xsi methodology to describe values.
-   * `<data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-    `xmlns:xs="http://www.w3.org/2001/XMLSchema"`
-    `xsi:type="xs:string">My String</data>`
+```xml
+<data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xsi:type="xs:string">My String</data>
+```
