@@ -59,7 +59,7 @@ Base64 encoding can be indicated for a node with the `extxs:encoding` attribute 
       ```
 
 ### extxs:dump node
-A `extxs:dump` node describes a parent node's data value and indicates that it cannot be reliably unserialized. A dump value's encoding can be described with the `extxs:encoding` attribute.
+A `extxs:dump` node describes a parent node's data value while also indicating that the value cannot be reliably unserialized. A dump value's encoding can be described with the `extxs:encoding` attribute.
    * example dump using "base64" encoding:
       ```xml
       <extxs:dump extxs:encoding="base64">aGVsbG8=</dump>
