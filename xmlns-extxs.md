@@ -5,7 +5,7 @@ Namespace for describing object metadata. For the purposes of the specification,
 
 See https://github.com/katmore/flat/wiki/xmlns for flat xml specification details.
 
-All examples in this specification assume this namespace has been declared with the tag "extxs"; ie: xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs", that the http://www.w3.org/2001/XMLSchema-instance namespace has been tagged as "xsi", and that the http://www.w3.org/2001/XMLSchema namespace as been tagged as "xs".
+All examples in this specification assume this namespace has been declared with the tag `extxs`; ie: `xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs`, that namespace `http://www.w3.org/2001/XMLSchema-instance` has been tagged as `xsi`, and that namespace `http://www.w3.org/2001/XMLSchema` has been tagged as `xs`.
 
 ### version 0.2
 ### Base64 Encoding
