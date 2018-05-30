@@ -1,4 +1,4 @@
-#Flat XML Schema
+# Flat XML Schema
 **An XML Namespace**
 
 Namespace for flat XML documents.
@@ -31,8 +31,9 @@ All examples in this specification assume this namespace has been declared with 
     `xsi:type="xs:string">My String</data>`
 
 #### Example Flat XML document
-`<?xml version="1.0" encoding="UTF-8"?>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <flat xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:fx="https://github.com/katmore/flat/wiki/xmlns" xmlns="https://github.com/katmore/flat/wiki/xmlns-object" xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs" fx:created="1970-01-01T00:00:00-00:00" fx:crc32="34D2" fx:md5="5d41402abc4b2a76b9719d911017c592" fx:meta="flat\data\hello" fx:flat-xml-ver="0.1">
-   <data `
-    `xsi:type="xs:string">hello</data>
-</flat>`
+   <data xsi:type="xs:string">hello</data>
+</flat>
+```
