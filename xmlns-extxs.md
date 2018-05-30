@@ -52,8 +52,8 @@ The `xsi:nil` attribute having the value `true` describes that a node has no cor
       <mynode xsi:nil="true" />
 
 ### extxs:encoding attribute
-Base64 encoding can be indicated for a node with the `extxs:encoding` attribute having the value `base64`.
- * example of node with base64 encoding, (the node data has the value `hello`):
+The encoding of a node's data value can be described with the [`extxs:encoding`](#extxsencoding-attribute) attribute.
+ * example of a node with `base64` data encoding, (the node data has the value `hello`):
       ```xml
       <mynode extxs:encoding="base64">aGVsbG8=</mynode>
       ```
