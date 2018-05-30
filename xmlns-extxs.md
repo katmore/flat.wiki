@@ -1,4 +1,4 @@
-#Flat XML Schema Extension
+# Flat XML Schema Extension
 **An XML Namespace**
 
 Namespace for describing object metadata. For the purposes of the specification, object metadata is defined as such properties as: data types, array indexes, encoding type, etc.
@@ -11,13 +11,17 @@ All examples in this specification assume this namespace has been declared with 
 ### Base64 Encoding
 use attribute "extxs:encoding" with value "base64"
  * example usage, considering the value "hello"
-   * `<mynode extxs:encoding="base64">aGVsbG8=</mynode>`
+      ```xml
+      <mynode extxs:encoding="base64">aGVsbG8=</mynode>`
+      ```
 
 ### Null Object Value
 A 'nil' value may be described with the attribute "xsi:nil" (without requiring an xsi:type attribute).
 
-For example:
-   * `<mynode xsi:nil="true" />`
+For Example:
+```xml
+<mynode xsi:nil="true" />
+```
 
 ### Describing Data Types
 The "xsi:type" attribute may  describe a node's data type.
@@ -43,28 +47,38 @@ Additionally, the "xsi:type" attribute value may be one of the following:
  * "extxs:UnknownType"
  * "extxs:EmptyString"
  * example xsi usage, considering a 'string' type with the value "My String": 
- * `<mynode`
-    `xsi:type="xs:string">My String</mynode>`
+ 
+    ```xml
+    <mynode xsi:type="xs:string">My String</mynode>
+    ```
 
 
 #### Array index, Hashmap key
  * "index": numerical integer value indicating a node's relationship to its parent as a reference.
    * example usage, considering a parent node "mylist" with 2 subset members:
-`<mylist>
-   <item extxs:index="0">Item 1</item>
-   <item extxs:index="1">Item 2</item>
-</mylist>`
+      ```xml
+      <mylist>
+         <item extxs:index="0">Item 1</item>
+         <item extxs:index="1">Item 2</item>
+      </mylist>
+      ```
  * "key": string value indicating a node's relationship to its parent as a reference.
    * example usage, considering a parent node "mything" with a member having key "my_first_thing" and another having key "my_second_thing" with corresponding values of "Thing 1" and "Thing 2":
-`
-<mything>
-   <part extxs:key="my_first_thing">Thing 1</part>
-   <part extxs:key="my_second_thing">Thing 2</part>
-</mything>
-`
+      ```xml
+      <mything>
+         <part extxs:key="my_first_thing">Thing 1</part>
+         <part extxs:key="my_second_thing">Thing 2</part>
+      </mything>
+      ```
 
 #### Dump Node
 Include the attribute "encoding" to describe encoding type. Acceptable values are "base64" and "none".
 examples:
-   * `<extxs:dump extxs:encoding="base64">aGVsbG8=</dump>`
-   * `<extxs:dump extxs:encoding="none">hello</dump>`
+   * example dump using "base64" encoding:
+      ```xml
+      <extxs:dump extxs:encoding="base64">aGVsbG8=</dump>
+      ```
+   * example dump using "none" encoding:
+      ```xml
+      <extxs:dump extxs:encoding="none">hello</dump>
+      ```
