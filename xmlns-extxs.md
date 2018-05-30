@@ -7,23 +7,8 @@ See https://github.com/katmore/flat/wiki/xmlns for flat xml specification detail
 
 All examples in this specification assume this namespace has been declared with the tag `extxs`; ie: `xmlns:extxs="https://github.com/katmore/flat/wiki/xmlns-extxs`, that namespace `http://www.w3.org/2001/XMLSchema-instance` has been tagged as `xsi`, and that namespace `http://www.w3.org/2001/XMLSchema` has been tagged as `xs`.
 
-### version 0.2
-### Base64 Encoding
-Base64 encoding can be indicated for a node with the `extxs:encoding` attribute having the value `base64`.
- * example of node with base64 encoding, (the node data has the value `hello`):
-      ```xml
-      <mynode extxs:encoding="base64">aGVsbG8=</mynode>`
-      ```
-
-
-      ```
-
-### Describing Data Types.
-This specification 
-
-
-
-#### xsi:type attribute values
+## version 0.2
+#### xsi:type attribute
 This specification includes a subset of [xsi:type](http://www.w3.org/TR/xmlschema-2/#built-in-primitive-datatypes) attribute values (those with the `xs` prefix) and an extended set of type description values (those with the `extxs` prefix).
    * xs:DateTime
    * xs:hexBinary
@@ -66,6 +51,13 @@ A `null` node data value can be indicated with the `xsi:nil` attribute having th
       ```xml
       <mynode xsi:nil="true" />
 
+### extxs:encoding attribute
+Base64 encoding can be indicated for a node with the `extxs:encoding` attribute having the value `base64`.
+ * example of node with base64 encoding, (the node data has the value `hello`):
+      ```xml
+      <mynode extxs:encoding="base64">aGVsbG8=</mynode>
+      ```
+
 ### extxs:dump node
 A `extxs:dump` node describes a parent node's data value and indicates that it cannot be reliably unserialized. A dump value's encoding can be described with the `extxs:encoding` attribute.
    * example dump using "base64" encoding:
@@ -76,3 +68,4 @@ A `extxs:dump` node describes a parent node's data value and indicates that it c
       ```xml
       <extxs:dump extxs:encoding="none">hello</dump>
       ```
+
