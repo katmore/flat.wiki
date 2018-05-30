@@ -1,6 +1,6 @@
 Flat is an experimental routable framework for php.
 
-* Read about:
+### TOC
  * [**flat-xml** specification](https://github.com/katmore/flat/wiki/xmlns)
 
 The flat framework. https://github.com/katmore/flat
