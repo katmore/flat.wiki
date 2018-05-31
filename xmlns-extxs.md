@@ -26,6 +26,7 @@ This specification includes a subset of [xsi:type](http://www.w3.org/TR/xmlschem
    * extxs:Resource
    * extxs:UnknownType
    * extxs:EmptyString
+   * extxs:Binary
 
 ### extxs:index attribute
 The `extxs:index` attribute describes a numerical integer value indicating a node's relationship to its parent; useful for when a node represents an array element.
