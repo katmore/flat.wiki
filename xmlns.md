@@ -19,7 +19,7 @@ All examples in this specification assume this namespace has been declared with 
   * `fx:md5`: md5 hash of a hypothetical object represented by the document; expressed as a base16 number.
 * Base64 Encoded Attribute value:
   * the encoded attribute value should be prefixed with `data:application/octet-stream;base64,`.
-  * example usage, considering the value `hello`:
+  * example element, considering the value `hello`:
     ```xml
     <mynode myattr="data:application/octet-stream;base64,aGVsbG8=" />
     ```
