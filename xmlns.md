@@ -3,7 +3,7 @@
 
 All examples in this specification assume this namespace has been declared with `fx` prefix; ie: `xmlns:fx="https://github.com/katmore/flat/wiki/xmlns"`.
 
-## Flat XML Specifications
+## Specifications
 * xml version: 1.0
 * character encoding must be UTF-8
 * Suggested namespace declarations:
